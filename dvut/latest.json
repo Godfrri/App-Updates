@@ -1,0 +1,66 @@
+{
+  "version": "12.3.4",
+  "url": "https://europe-west2-data-validator-tool-63093.cloudfunctions.net/dvutUpdates/download/v12.3.4",
+  "size": 51813232,
+  "sha256": "a26799776fe0e4eb4887aa9739bdf1ad34b4a777d45d631b1be8db31606312af",
+  "notes": "DVUT v12.3.4\n- When an update is required, DVUT says so in the output box and only the Update button works until you install it.\n- When M3 can't check the API and Transaction before an upload, the message now shows M3's own reason instead of saying the pair is not valid for the CMP and DIVI.",
+  "history": [
+    {
+      "version": "12.3.4",
+      "notes": "- When an update is required, DVUT says so in the output box and only the Update button works until you install it.\n- When M3 can't check the API and Transaction before an upload, the message now shows M3's own reason instead of saying the pair is not valid for the CMP and DIVI."
+    },
+    {
+      "version": "12.3.3",
+      "notes": "- The app has a cleaner icon that stays sharp in the taskbar and title bar.\n- If you close DVUT after an update has downloaded, the update installs as it closes, so the next time you open DVUT you get the new version."
+    },
+    {
+      "version": "12.3.2",
+      "notes": "- When you move the window to another screen it resizes as it crosses over, instead of jumping after you let go of the mouse."
+    },
+    {
+      "version": "12.3.1",
+      "notes": "- An update keeps your previous version until the new one opens, and puts it back if the new one fails to start.\n- Updates install and restart DVUT when its folder name contains `[` or `]`.\n- Opening a second DVUT no longer removes an update the first one downloaded.\n- If a downloaded update goes missing before you restart, the button goes back to Update so you can download it again."
+    },
+    {
+      "version": "12.3.0",
+      "notes": "- The app uses one font and one set of text sizes, and every button, box and dropdown is the same height.\n- The yellow download folder icon is redrawn so it stays sharp, and the refresh and theme icons are a bit bigger.\n- The log shows small coloured icons instead of emoji. Text copied from the log still has them.\n- Detail lines, such as the missing columns of an MRS003 template, sit right under their message instead of after a blank line.\n- Upload, retry and workbook finish lines show a warning mark when some records failed.\n- Log messages are shorter, a cancelled download shows as a note instead of an error, and a file that can't be read during validation shows the reason.\n- A long file path that doesn't fit starts with \u2026.\n- The Errors box is red only when there are errors.\n- Clicking the User, Env, Records, Progress or Errors box no longer puts a text cursor in it. A User or Env value too long for its box shows in full when you hover over it.\n- Dropdowns show an arrow and list more items before they scroll, and the sheet list is wide enough for long sheet names.\n- Opening the Program, Transaction or sheet list shows the current choice in the middle of the list, on any screen size.\n- Disconnected in the options bar is no longer cut off.\n- All pop-up windows share one look. Upload to M3 shows the Program, Transaction, CMP and DIVI it uploads to, and the M3 sign-in window has labelled boxes.\n- Pressing Stop no longer lets rows that are waiting to be sent again after a connection problem go to M3.\n- With Parallel and Stop on Error, rows waiting to be sent again are not sent after the first error.\n- A row M3 refuses before running the transaction, for example without authority to the program, counts as an error instead of OK.\n- In Workbook Mode, a row that returns nothing no longer stops later sheets from getting the values another row with the same *ID returns.\n- Stop still stops an upload after the 12-hour session has ended.\n- A parallel upload no longer stalls row by row when the login server can't be reached to renew the token early.\n- Tabs, line breaks and no-break spaces at the start or end of a value are flagged as Starting Space or Ending Space.\n- An issue longer than 255 characters in the validation report has no link, so Excel opens the file without repairing it.\n- Web addresses in reports and downloads stay plain text, and a row with a very long one is no longer left partly blank.\n- A Sub API Call that finds no rows counts as an empty list, so Sub Not Exist values pass and Conditions on it no longer stop the validation.\n- If one of a Sub API Call's parameter sets fails, its sub master counts as not loaded instead of being checked against part of the list.\n- Stopping a validation during its last column shows Validation stopped.\n- ExportMI Sub API Calls on tables whose names end in two digits, such as EXT100, read the right table.\n- Sub Master download doesn't save a sheet with more rows than Excel allows, and says so.\n- Sub Master download no longer saves a file with only the Main sheet when the sub master list didn't load.\n- Only one Sub Master download runs at a time, and the ION file or Refresh can't change the connection while it runs.\n- A validation and an upload can't run at the same time, and Start Validation waits while Validation Results are being saved.\n- MRS003 Template no longer saves an empty template when M3 returns no fields.\n- Typing a CMP before choosing an ION file no longer shows an M3 error.\n- Picking another data file while one is still loading is ignored, so the file shown is the one used.\n- Restoring the saved Program at start-up no longer replaces the Transaction list of a Program you have just picked.\n- In Workbook Mode, changing CMP or DIVI refreshes the workbook preview.\n- A failed Refresh or sign-in keeps the saved Program and Transaction for the next start.\n- The Skip Rows tip in the workbook upload window says the number is the last row skipped.\n- A DIVI column in the upload data is used for each row, and the DIVI box only fills in rows without one. Upload to M3 says when the DIVI comes from the file.\n- A mandatory column missing from the data file makes every row fail validation, except CONO, and DIVI when the DIVI box has a value.\n- A Sub value shows Sub master not loaded - cannot check instead of Invalid sub master when its sub master can't be loaded.\n- The text nan in a cell is flagged as a Null value.\n- An empty line in a CSV counts as a blank row, as an empty row does in Excel, so row numbers and Skip Rows match the file. Empty rows at the end of a CSV are ignored.\n- The license check at start-up keeps trying for up to about 45 seconds while the PC connects to the network or the license server starts up, instead of asking for the key.\n- If the license server still can't be reached, the activation window has a Try again button."
+    },
+    {
+      "version": "12.2.9",
+      "notes": "- No user-facing changes."
+    },
+    {
+      "version": "12.2.8",
+      "notes": "- A Sub API Call using EXPORTMI SelectPad loads all records instead of stopping at 10,000.\n- The Program and Transaction boxes show their names in grey again when nothing is selected.\n- The theme button icon is larger and matches the refresh icon.\n- Large ExportMI Sub API Calls load faster, with up to 16 M3 calls running at once across all sub masters in a template.\n- ExportMI Sub API Calls on tables without sort option 00 in CRS021 can load more than 10,000 records.\n- M3 lookups that get a busy or temporarily unavailable answer are tried again a few times before they fail."
+    },
+    {
+      "version": "12.2.7",
+      "notes": "- Text typed in the Program and Transaction dropdowns uses the normal text color."
+    },
+    {
+      "version": "12.2.6",
+      "notes": "- Leading and trailing spaces in upload file headers are ignored during validation and upload."
+    },
+    {
+      "version": "12.2.5",
+      "notes": "- Light mode uses neutral grey look with darker text. Buttons now darken when you hover over them.\n- Dark mode uses near-black look.\n- The Skip Rows bar and the log box now line up with the file path boxes above them, and the boxes on the left end where the buttons end."
+    },
+    {
+      "version": "12.2.4",
+      "notes": "- Submaster downloads show each error once in Field : Error format.\n- Submasters download in parallel, so a slow API does not hold up the others.\n- Submaster download errors show the warning icon after the field name and colon.\n- Stop cancels the remaining submaster downloads and keeps completed sheets in the file.\n- The ExportMI progress line no longer has a blank gap above it."
+    },
+    {
+      "version": "12.2.3",
+      "notes": "- In the Program and Transaction boxes you can only type text that matches something in the list. Once you've picked one, clear it before typing again.\n- Refresh checks for a new version even when no ION file is selected. Without an ION file the button doesn't spin.\n- If a newer version comes out after an update has downloaded, Refresh finds it and the Update button shows its notes.\n- Update and Restart always get the newest version, even if a newer one came out after the last check."
+    },
+    {
+      "version": "12.2.2",
+      "notes": "- The Update and Restart buttons have icons. While an update downloads, the button is greyed out and keeps its icon, without the red dot.\n- The what's-new list on the Update button no longer ends with a \"Changes before \u2026 are not listed\" line."
+    },
+    {
+      "version": "12.2.1",
+      "notes": "- While an update downloads, the Update button is greyed out but keeps its red dot.\n- The theme button and the Parallel tick no longer show tooltips.\n- Hovering the **Update** button shows what's new: the release notes of every version between yours and the update, newest first."
+    }
+  ],
+  "signature": "8lkfNvYooyBlFtV2yklSK4Pk1uiZjT/2BR48bwZKfy9zcnbE6jmAgc501uUKk9wz0oDAoJjvBME0/G1K1a7CCg=="
+}
