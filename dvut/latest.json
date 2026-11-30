@@ -1,10 +1,15 @@
 {
-  "version": "12.3.4",
-  "url": "https://europe-west2-data-validator-tool-63093.cloudfunctions.net/dvutUpdates/download/v12.3.4",
-  "size": 51813232,
-  "sha256": "a26799776fe0e4eb4887aa9739bdf1ad34b4a777d45d631b1be8db31606312af",
-  "notes": "DVUT v12.3.4\n- When an update is required, DVUT says so in the output box and only the Update button works until you install it.\n- When M3 can't check the API and Transaction before an upload, the message now shows M3's own reason instead of saying the pair is not valid for the CMP and DIVI.",
+  "version": "12.3.5",
+  "url": "https://europe-west2-data-validator-tool-63093.cloudfunctions.net/dvutUpdates/download/v12.3.5",
+  "size": 51812872,
+  "sha256": "95bbe11ee9a8741eab5d8daae92d1f434a2ff73377aba4e880447e1ff9aff3e0",
+  "notes": "DVUT v12.3.5",
+  "min_version": "12.3.5",
   "history": [
+    {
+      "version": "12.3.5",
+      "notes": "- No user-facing changes."
+    },
     {
       "version": "12.3.4",
       "notes": "- When an update is required, DVUT says so in the output box and only the Update button works until you install it.\n- When M3 can't check the API and Transaction before an upload, the message now shows M3's own reason instead of saying the pair is not valid for the CMP and DIVI."
@@ -62,5 +67,5 @@
       "notes": "- While an update downloads, the Update button is greyed out but keeps its red dot.\n- The theme button and the Parallel tick no longer show tooltips.\n- Hovering the **Update** button shows what's new: the release notes of every version between yours and the update, newest first."
     }
   ],
-  "signature": "8lkfNvYooyBlFtV2yklSK4Pk1uiZjT/2BR48bwZKfy9zcnbE6jmAgc501uUKk9wz0oDAoJjvBME0/G1K1a7CCg=="
+  "signature": "ps9gZ8NE+of7VYFEEUCnFfVeGC9xJIGd/W7l0YFy96lFiUjM+peJmByGuNFe72nPbH70XcOe1K3EqmRMxuG7BA=="
 }
