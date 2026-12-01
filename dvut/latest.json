@@ -1,11 +1,15 @@
 {
-  "version": "12.3.9",
-  "url": "https://europe-west2-data-validator-tool-63093.cloudfunctions.net/dvutUpdates/download/v12.3.9",
-  "size": 39255592,
-  "sha256": "51995932d92c60922714f956de43e42532da65235c1f50ec498fad44a57a3eb5",
-  "notes": "DVUT v12.3.9",
+  "version": "12.4.0",
+  "url": "https://europe-west2-data-validator-tool-63093.cloudfunctions.net/dvutUpdates/download/v12.4.0",
+  "size": 39257512,
+  "sha256": "bcacfd001d535e43cb0a5029d2ae73a4a0adb78231502c67b4a91f3092961e9a",
+  "notes": "DVUT v12.4.0\n- After you switch ION Config File, CMP or DIVI, an API or transaction that the new connection doesn't offer is cleared, and the transaction list is reloaded for the new connection. Your earlier pick comes back when you switch back.\n- If the transaction list can't be loaded after one of those switches, the old list is cleared and the log says why.",
   "min_version": "12.3.7",
   "history": [
+    {
+      "version": "12.4.0",
+      "notes": "- After you switch ION Config File, CMP or DIVI, an API or transaction that the new connection doesn't offer is cleared, and the transaction list is reloaded for the new connection. Your earlier pick comes back when you switch back.\n- If the transaction list can't be loaded after one of those switches, the old list is cleared and the log says why."
+    },
     {
       "version": "12.3.9",
       "notes": "- No user-facing changes."
@@ -83,5 +87,5 @@
       "notes": "- While an update downloads, the Update button is greyed out but keeps its red dot.\n- The theme button and the Parallel tick no longer show tooltips.\n- Hovering the **Update** button shows what's new: the release notes of every version between yours and the update, newest first."
     }
   ],
-  "signature": "JTSMHXKQFpGaymxUwLmFbKe6gdb0zNhDNpyjy9qVSysAP9u/oK1y/NFUe7X07yvzxJ0LEePa53r1zfRLxQ7pCQ=="
+  "signature": "rdsbTLQYJhelJFeaeqREHn6OxG+B5fdS5szjGvlLl29Z8lwSsTeadVYszvHSMci+0Wp6dNMrPY+fhxuHwEG/DQ=="
 }
