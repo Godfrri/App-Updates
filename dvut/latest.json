@@ -1,11 +1,15 @@
 {
-  "version": "12.3.8",
-  "url": "https://europe-west2-data-validator-tool-63093.cloudfunctions.net/dvutUpdates/download/v12.3.8",
-  "size": 39256352,
-  "sha256": "4a2cc89df473d467e9acdcfc52daae5b2162f988feb18b281e3a2fb1dd6cbbcc",
-  "notes": "DVUT v12.3.8\n- While an update is required, its message stays in the log until you install it.\n- A Sub Master list that can't be downloaded adds its message to the log instead of clearing the log.",
+  "version": "12.3.9",
+  "url": "https://europe-west2-data-validator-tool-63093.cloudfunctions.net/dvutUpdates/download/v12.3.9",
+  "size": 39255592,
+  "sha256": "51995932d92c60922714f956de43e42532da65235c1f50ec498fad44a57a3eb5",
+  "notes": "DVUT v12.3.9",
   "min_version": "12.3.7",
   "history": [
+    {
+      "version": "12.3.9",
+      "notes": "- No user-facing changes."
+    },
     {
       "version": "12.3.8",
       "notes": "- While an update is required, its message stays in the log until you install it.\n- A Sub Master list that can't be downloaded adds its message to the log instead of clearing the log."
@@ -79,5 +83,5 @@
       "notes": "- While an update downloads, the Update button is greyed out but keeps its red dot.\n- The theme button and the Parallel tick no longer show tooltips.\n- Hovering the **Update** button shows what's new: the release notes of every version between yours and the update, newest first."
     }
   ],
-  "signature": "5k1yKhGXmOHGQBwiaxbOp0MXDaVmjq9Ygbd2lgtYP855ixwRfr4/GEI5MEkPIUkfb/UZ4F2quwrCJF5Yvbp6Dw=="
+  "signature": "JTSMHXKQFpGaymxUwLmFbKe6gdb0zNhDNpyjy9qVSysAP9u/oK1y/NFUe7X07yvzxJ0LEePa53r1zfRLxQ7pCQ=="
 }
