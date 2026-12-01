@@ -1,11 +1,15 @@
 {
-  "version": "12.3.5",
-  "url": "https://europe-west2-data-validator-tool-63093.cloudfunctions.net/dvutUpdates/download/v12.3.5",
-  "size": 51812872,
-  "sha256": "95bbe11ee9a8741eab5d8daae92d1f434a2ff73377aba4e880447e1ff9aff3e0",
-  "notes": "DVUT v12.3.5",
-  "min_version": "12.3.5",
+  "version": "12.3.6",
+  "url": "https://europe-west2-data-validator-tool-63093.cloudfunctions.net/dvutUpdates/download/v12.3.6",
+  "size": 51814760,
+  "sha256": "a080238e56294610a928832e3decc422ef3eda2a99c9fd4d8e7be41d7c153e00",
+  "notes": "DVUT v12.3.6\n- DVUT opens faster.",
+  "min_version": "12.3.6",
   "history": [
+    {
+      "version": "12.3.6",
+      "notes": "- DVUT opens faster."
+    },
     {
       "version": "12.3.5",
       "notes": "- No user-facing changes."
@@ -67,5 +71,5 @@
       "notes": "- While an update downloads, the Update button is greyed out but keeps its red dot.\n- The theme button and the Parallel tick no longer show tooltips.\n- Hovering the **Update** button shows what's new: the release notes of every version between yours and the update, newest first."
     }
   ],
-  "signature": "ps9gZ8NE+of7VYFEEUCnFfVeGC9xJIGd/W7l0YFy96lFiUjM+peJmByGuNFe72nPbH70XcOe1K3EqmRMxuG7BA=="
+  "signature": "ItM+gGaUgdI7sIzYqez87NyDXXpSk9B+DIuaoO5HgiyHAHR2JW/DQwQ5vy9JCN98rF81nlo9WtQ7FJTsd8PNBg=="
 }
