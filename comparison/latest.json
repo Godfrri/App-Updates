@@ -1,10 +1,14 @@
 {
-  "version": "4.3.1",
-  "url": "https://asia-southeast1-data-validator-tool-63093.cloudfunctions.net/comparisonUpdates/download/v4.3.1",
-  "size": 52320763,
-  "sha256": "284546c795cc9725fc67add792553b290e33c6fda904ff54d4b83ecff6141dd0",
-  "notes": "PUCT v4.3.1\n- When an update is required, PUCT says so next to **Update**, and only **Update** works until you install it. Anything already running finishes first, and its **Cancel** button still works.",
+  "version": "4.3.2",
+  "url": "https://asia-southeast1-data-validator-tool-63093.cloudfunctions.net/comparisonUpdates/download/v4.3.2",
+  "size": 52320205,
+  "sha256": "0376b6d01f78507436cf562d27b5f7afed6c57ca9082d28eada220078fffea50",
+  "notes": "PUCT v4.3.2",
   "history": [
+    {
+      "version": "4.3.2",
+      "notes": "- No user-facing changes."
+    },
     {
       "version": "4.3.1",
       "notes": "- When an update is required, PUCT says so next to **Update**, and only **Update** works until you install it. Anything already running finishes first, and its **Cancel** button still works."
@@ -62,6 +66,6 @@
       "notes": "- New **Load from Config** button (before Reset Mapping) applies the chosen Comparison Config: column settings, mappings, SQL and M3 selections. Choosing a config file or starting the app no longer applies it.\n- Re-running a query keeps your column mappings.\n- Fixed M3 selections coming back wrong after Refresh or reconnecting.\n- Column names with leading or trailing spaces keep them when a config is saved and loaded.\n- The config Save button now sits beside the Comparison Config button.\n- **Run Comparison** is now **Compare**, and **Save** is now **Save Report**.\n- Lighter text throughout, the Matched count in green, and stronger button colours in dark mode."
     }
   ],
-  "min_version": "4.3.1",
-  "signature": "8oDV2OHWtEHllR2ImWGFLpouAy+n8jW+8Y4bxCY9KNTlAa1YvI9zCenf1aNaKoIo0rXaIXasUgcsPmMtH9KvBQ=="
+  "min_version": "4.3.2",
+  "signature": "3Vyx+dFJG04xf9F/k+NjGWE3E+U6uQJS+pu2WfUIFMnJfzdxCPtRBy4Q+No0JJhDED6CasJUn6xsd8lmJjDOCQ=="
 }
