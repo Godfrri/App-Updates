@@ -1,0 +1,91 @@
+{
+  "version": "4.0.4",
+  "url": "https://asia-southeast1-data-validator-tool-63093.cloudfunctions.net/datapulseUpdates/download/v4.0.4",
+  "size": 52510512,
+  "sha256": "fa73f73e7bb5a2aea7664a2998d626ef76169f7df667b3fb82361115a2e3553d",
+  "notes": "DataPulse v4.0.4\n- When an update is required, DataPulse says so next to **Update**, and only **Update** works until you install it. Anything already running finishes first, including **Update M3 DB**, and its **Cancel** or **Stop** button still works.\n- **Restart** also waits for a download, a copy or an **Update M3 DB** that is still running.",
+  "history": [
+    {
+      "version": "4.0.4",
+      "notes": "- When an update is required, DataPulse says so next to **Update**, and only **Update** works until you install it. Anything already running finishes first, including **Update M3 DB**, and its **Cancel** or **Stop** button still works.\n- **Restart** also waits for a download, a copy or an **Update M3 DB** that is still running."
+    },
+    {
+      "version": "4.0.3",
+      "notes": "- The **Reuse extracted tables** checkbox is now called **Reuse Extract**, and its box lines up with the text.\n- New **Dynamic Indexing** tick box on the Business Engine Query tab reads each table through the M3 index that fits the query. Queries come back faster, most of all on filters and joins an index covers. Reads that take one call either way, and very large whole-table reads, run as before. The results are the same, in the same order."
+    },
+    {
+      "version": "4.0.2",
+      "notes": "- The **IonAPI File** button is called **ION Config File** again.\n- The ION config path box is the same width as the **Upload File** box again when there is no update."
+    },
+    {
+      "version": "4.0.1",
+      "notes": "- The **Update** button now sits after the IonAPI path, before CMP."
+    },
+    {
+      "version": "4.0.0",
+      "notes": "- **Update M3 DB** and **Update from File** could save to the tenant you used before after you loaded another IonAPI file. They now always save to the tenant the preview was read from, and each tenant has its own Edge sign-in, so you sign in once more per tenant.\n- Loading or removing an IonAPI file closes an open update preview, and a preview read from another tenant is never run."
+    },
+    {
+      "version": "3.9.9",
+      "notes": "- New **Update from File** button on the Business Engine Query tab's SQL view updates M3 records from the Upload file: a row per record with its key fields and a column for each field to change. An empty cell clears the field.\n- **Update M3 DB** previews mark a new value that is empty as blank, and its confirmation dialogs are wider.\n- **Cancel** stops an **Update M3 DB** preview straight away, also in its first seconds, instead of after the whole read.\n- **Load query** in the query history is blue again, so it stands out from **Delete**.\n- **Update M3 DB** says why it can't run when you point at it, as **Update from File** does.\n- The **ION Config File** button is now **IonAPI File**, the name used everywhere else in the app.\n- Grey buttons, dropdowns, keyboard focus outlines and the SQL error box now look the same everywhere, in both themes.\n- The tabs, toolbar and results no longer sit in a box: a line separates them from the file rows, and the selected tab is underlined instead of filled blue.\n- The top strip is two rows instead of three: CMP and DIVI sit beside the IonAPI file, and **Skip** (was Skip Row), Scale and the theme button beside the Upload file, lined up in columns. Scale shows just its value, without an arrow.\n- **IonAPI File**, **Upload File** and the other grey buttons use a slightly darker grey, the same as M3 Config Checker's file buttons.\n- Cancelling a query or API run shows a blue notice instead of a red error.\n- Ctrl+Enter runs the query in the DataLake SQL editor too, and Escape closes the M3 Login dialog."
+    },
+    {
+      "version": "3.9.8",
+      "notes": "- New **Update M3 DB** button on the Business Engine Query tab's SQL view runs an SQL `UPDATE` against M3. It shows only for licenses it has been turned on for. It first asks you to acknowledge a warning, then shows the records that will change with the current and new values coloured side by side, always read fresh from M3. A record that changes in M3 after the preview is left as it is. Once you confirm that you take full responsibility for the update, it saves them through Business Engine Data Management from a hidden Edge window, about six records a second, or about ten when the records sit next to each other in the table, such as a range of item numbers. The window comes up only when M3 asks you to sign in and goes away once you have; you stay signed in until DataPulse closes. It skips M3's checks and keeps a before/after log of every change, which you can save with **Download log** or open from the result. A red **Stop** ends the update at any point.\n- **Get Data** with an `UPDATE` in the editor now says to use **Update M3 DB**, instead of \"Only SELECT queries are supported\".\n- The result line under the grid keeps the same height on the SQL and Data views, so nothing above it jumps when you switch."
+    },
+    {
+      "version": "3.9.7",
+      "notes": "- Business Engine queries with `<`, `>`, `<=`, `>=` or `BETWEEN` on a text field, such as `WHERE OBORST < 77`, now let M3 do the filtering instead of reading the whole table.\n- Business Engine queries with `<>` on a value ending in a space, such as `OBORST <> '22 '`, no longer leave out matching rows.\n- Business Engine queries filtering on a value that contains \"order by\" no longer stop with \"Don't do 'order by'\".\n- Business Engine queries with `NOT IN (...)`, `NOT F = ...`, `= ''`, `<> ''`, `LIKE 'abc%'` or `YEAR(date) = 2026` in WHERE let M3 do the filtering instead of reading the whole table.\n- Business Engine queries filtering a CTE or a subquery in FROM, such as `WITH L AS (SELECT ... FROM OOLINE) SELECT ... FROM L WHERE OBITNO = 'X'`, let M3 filter the table inside instead of reading all of it.\n- Business Engine queries with `IN (SELECT ...)`, `EXISTS (...)` or a subquery using the outer row's key can read the other table for just the matching keys, like a join.\n- Business Engine `COUNT(*)` queries with `IN (...)` on a few values are counted in M3 instead of reading the rows.\n- Business Engine queries with a WHERE filter start reading from M3 sooner, without first checking the filter with M3.\n- Business Engine queries with values that differ only by trailing spaces, such as `IN ('CUST1', 'CUST1 ')`, no longer return rows twice.\n- Business Engine queries that look up a joined table once per value of an `IN (...)` list read those values at the same time instead of one after another.\n- Business Engine queries that use a function such as `IFNULL`, or name a column like a field (`AS OBTOTQ`), no longer read the whole table without its filters.\n- Business Engine queries with a LEFT JOIN that WHERE also filters on, such as `LEFT JOIN OOLINE L ... WHERE L.OBITNO = 'X'`, can read the first table for just the matching keys.\n- Business Engine queries no longer miss rows when WHERE has `CASE WHEN ... AND ...`, when a LEFT JOIN follows a CROSS or NATURAL JOIN without an alias, or when LIMIT is used with `JOIN (VALUES ...)`.\n- Business Engine queries with `WITH ... AS MATERIALIZED (...)` no longer fail."
+    },
+    {
+      "version": "3.9.6",
+      "notes": "- **.csv** and **.xlsx** downloads with more than 1,000,000 rows save as several files ending `_part1`, `_part2` and so on, so every row opens in Excel, instead of the Excel download failing.\n- Saving a download over a file that's open in another program names that file and asks you to close it, instead of showing the name of a temporary file."
+    },
+    {
+      "version": "3.9.5",
+      "notes": "- DataPulse has a new icon."
+    },
+    {
+      "version": "3.9.4",
+      "notes": "- Business Engine queries read large tables faster, especially when a table's keys have big gaps.\n- Business Engine queries spend less time on each page of records they receive, which speeds up wide tables.\n- The license check tries again when the connection drops, says what went wrong, and has a **Try again** button that checks your saved license without typing the key.\n- A valid license is no longer sometimes refused at startup as \"Key already used on another device\".\n- **Reuse extracted tables** now picks up rows added, changed or deleted in M3 since the table was read.\n- Business Engine queries with parameters such as `:FromDate` now say straight away which parameters need a value, instead of \"Incorrect number of bindings supplied\".\n- Column names in double quotes, such as `\"From Wh\"` or `\"Customer's name\"`, no longer make Business Engine queries fail with \"No table with that name exists\" or \"A string literal is not closed\".\n- When your screens use different scaling, such as 125% and 175%, DataPulse is sharp on each screen, and maximizing it fills exactly that screen instead of leaving a thin white line at its edge or a line of the app on the next screen.\n- Dragging DataPulse to a screen with different scaling resizes it as it crosses over, like other apps, instead of jumping to the new size when you let go of the mouse.\n- Changing the Windows scale, screen resolution or taskbar while DataPulse is open resizes it and its contents for the new setting, instead of leaving it at the wrong size.\n- Upload values such as `NA` (Namibia), `N/A`, `NULL` or `None` are sent to M3 as they are instead of as blanks.\n- Upload files with a number or a date as a column heading can be mapped, and no longer stop the IonAPI and Upload files reopening at startup.\n- Get Data names a mapped Upload column that was renamed or removed, instead of running without it.\n- A sheet that fails to open no longer stays selected, or opens at the next start.\n- A failed Excel download no longer deletes the file you chose to replace.\n- A failed download or copy says why, instead of only \"Download failed\" or \"Copy failed\".\n- Filtering, clearing a filter or paging quickly no longer leaves an older page on screen, so downloads match what the filters show.\n- API results cleared by changing the program or refreshing no longer come back on the Data tab.\n- Picking another program quickly no longer shows the previous program's transactions.\n- Loading a history run of a transaction without inputs, such as MRS001MI LstPrograms, keeps its chosen output fields.\n- Cancel works when clicked straight after **Get Data**.\n- Cancelling the M3 login during Get Data no longer asks again for every batch of calls; **Retry Failed** sends the rest once you are connected.\n- The M3 login box closes when DataPulse stops waiting for it.\n- When M3 comes back after a failed connect, programs, CMP and DIVI load without clicking refresh.\n- Clicking refresh or **ION Config File** while DataPulse is connecting no longer starts a second connect.\n- Updates install and restart DataPulse when its folder name contains `[` or `]`.\n- Opening a second DataPulse no longer removes an update the first one downloaded, and an update that went missing can be downloaded again.\n- An update keeps your previous version until the new one opens, and puts it back if the new one fails to start."
+    },
+    {
+      "version": "3.9.3",
+      "notes": "- The **CMP**, **DIVI**, **Skip Row** and **Scale** boxes use the Data Validation tool's colours and are all the same height, with easier-to-read labels and a blue border on the box in use.\n- The reconnect, theme, **ION Config File**, **Upload File**, **Format SQL**, **Data** and **History** buttons are grey in light and dark mode.\n- Business Engine queries read fewer records from large tables joined to a small filtered one, such as ODHEAD, MHDISH or OINVOH joined to the lines of one invoice.\n- Business Engine queries that join a table to a CTE, such as the deliveries of one month, read only the rows of that table the CTE needs.\n- Business Engine queries read the tables other tables are waiting for first, and stop a full read of a table once its few matching keys can be read directly.\n- Business Engine queries no longer read a whole table when a joined value is blank, such as a transfer line without a customer order.\n- Business Engine queries with text on a number field, such as `OQCONN = 'REPLACE_WITH_SHIPMENT_NUMBER'`, finish straight away with no rows instead of reading every table in full."
+    },
+    {
+      "version": "3.9.2",
+      "notes": "- Changes you save in the Upload file are picked up straight away, even with the file still open in Excel. New sheets show up in the sheet list.\n- The refresh button can check for updates even when no IonAPI file is loaded.\n- **Update** now always gets the latest version.\n- The program and transaction boxes only let you type text that matches something in the list.\n- The program and transaction boxes no longer let you type beside a selected value. Clear the selection to search again."
+    },
+    {
+      "version": "3.9.1",
+      "notes": "- The **Format** button is now labelled **Format SQL**."
+    },
+    {
+      "version": "3.9.0",
+      "notes": "- Hovering the **Update** button shows what's new: the release notes of every version between yours and the update, newest first.\n- The Update button keeps its download icon while an update downloads."
+    },
+    {
+      "version": "3.8.18",
+      "notes": "- Numbers in queries keep their numeric meaning, and copying results is faster."
+    },
+    {
+      "version": "3.8.10",
+      "notes": "- Fixed the tab shown at startup and joins on columns of unknown type.\n- Fixed edge cases in query planning and update handling."
+    },
+    {
+      "version": "3.8.6",
+      "notes": "- Updated blue theme."
+    },
+    {
+      "version": "3.8.2",
+      "notes": "- Changed the tool's colours and moved the Update button."
+    },
+    {
+      "version": "3.8.1",
+      "notes": "- Purple primary buttons and active tabs in both themes.\n- The footer now displays the installed app version automatically.\n- Signed in-app updates with licensed private downloads."
+    }
+  ],
+  "min_version": "4.0.4",
+  "signature": "VOHRQ8wBdVA39aTk9Ip+NHeY445uF3znOmp1JUkFOVWDi251JY0NlSUiKQyubUac0WKIsR/8HhudjA6VbewrCg=="
+}
