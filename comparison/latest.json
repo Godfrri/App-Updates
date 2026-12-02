@@ -1,0 +1,67 @@
+{
+  "version": "4.3.1",
+  "url": "https://asia-southeast1-data-validator-tool-63093.cloudfunctions.net/comparisonUpdates/download/v4.3.1",
+  "size": 52320763,
+  "sha256": "284546c795cc9725fc67add792553b290e33c6fda904ff54d4b83ecff6141dd0",
+  "notes": "PUCT v4.3.1\n- When an update is required, PUCT says so next to **Update**, and only **Update** works until you install it. Anything already running finishes first, and its **Cancel** button still works.",
+  "history": [
+    {
+      "version": "4.3.1",
+      "notes": "- When an update is required, PUCT says so next to **Update**, and only **Update** works until you install it. Anything already running finishes first, and its **Cancel** button still works."
+    },
+    {
+      "version": "4.3.0",
+      "notes": "- No user-facing changes."
+    },
+    {
+      "version": "4.2.9",
+      "notes": "- On the **Extract File** tab, the Extract data now starts on the same line as the Upload grid, like it does on the other tabs.\n- On the **API** tab, the rows of the Upload grid and the API Input grid line up across the two panes.\n- Long descriptions in the Upload grid end in \"...\" and show the full text when you point at them, instead of pushing the grid wider than the pane.\n- The Extract count at the top is always labelled \"Extract\", and the Upload grid's first column is called \"Field\", like the API Input grid.\n- New **Dynamic Indexing** tick box on the **Business Engine Query** tab reads each table through the M3 index that fits the query. Queries come back faster, most of all on filters and joins an index covers. Reads that take one call either way, and very large whole-table reads, run as before. The results are the same, in the same order, and PUCT remembers whether it's ticked.\n- Business Engine queries with `<`, `>`, `<=`, `>=` or `BETWEEN` on a text field, such as `WHERE OBORST < 77`, let M3 do the filtering instead of reading the whole table.\n- Business Engine queries with `NOT IN (...)`, `NOT F = ...`, `= ''`, `<> ''`, `LIKE 'abc%'` or `YEAR(date) = 2026` in WHERE let M3 do the filtering instead of reading the whole table.\n- Business Engine queries filtering a CTE or a subquery in FROM, such as `WITH L AS (SELECT ... FROM OOLINE) SELECT ... FROM L WHERE OBITNO = 'X'`, let M3 filter the table inside instead of reading all of it.\n- Business Engine queries with `IN (SELECT ...)`, `EXISTS (...)` or a subquery using the outer row's key can read the other table for just the matching keys, like a join.\n- Business Engine queries with a LEFT JOIN that WHERE also filters on, such as `LEFT JOIN OOLINE L ... WHERE L.OBITNO = 'X'`, can read the first table for just the matching keys.\n- Business Engine `COUNT(*)` queries with `IN (...)` on a few values are counted in M3 instead of reading the rows.\n- Business Engine queries with a WHERE filter start reading from M3 sooner, and a joined table looked up once per value of an `IN (...)` list reads those values at the same time instead of one after another.\n- Business Engine queries with `<>` on a value ending in a space, such as `OBORST <> '22 '`, no longer leave out matching rows, and values that differ only by trailing spaces, such as `IN ('CUST1', 'CUST1 ')`, no longer return rows twice.\n- Business Engine queries that use a function such as `IFNULL`, or name a column like a field (`AS OBTOTQ`), no longer read the whole table without its filters.\n- Business Engine queries no longer miss rows when WHERE has `CASE WHEN ... AND ...`, when a LEFT JOIN follows a CROSS or NATURAL JOIN without an alias, or when LIMIT is used with `JOIN (VALUES ...)`.\n- Business Engine queries filtering on a value that contains \"order by\" no longer stop with \"Don't do 'order by'\", and `WITH ... AS MATERIALIZED (...)` no longer fails."
+    },
+    {
+      "version": "4.2.8",
+      "notes": "- The PUCT icon is now purple and green, the same colours as the **Compare** and **Save Report** buttons."
+    },
+    {
+      "version": "4.2.7",
+      "notes": "- When you move PUCT to a screen with a different Windows scale while it's maximized, or restore it after that, its text and buttons are sized for the screen it's on instead of the screen it came from.\n- Changing the Windows scale or screen resolution while PUCT is open resizes it for the new setting."
+    },
+    {
+      "version": "4.2.6",
+      "notes": "- PUCT has a new icon, an orange and green square with an equals sign, so it's easier to spot in the taskbar.\n- PUCT no longer sometimes refuses a valid license with \"Key already used on another device\" when Windows is busy just after you sign in.\n- If PUCT can't reach the license server when it starts, it tries once more by itself. If that fails too, the license window has a **Try again** button, so you don't have to enter your key again.\n- An update keeps your previous version until the new one opens, and puts it back if the new one fails to start.\n- Updates install and restart PUCT when its folder name contains `[` or `]`.\n- Opening a second PUCT no longer removes an update the first one downloaded, and an update that went missing can be downloaded again.\n- Business Engine queries read large tables faster, especially when a table's keys have big gaps, and spend less time on each page of records, which speeds up wide tables.\n- Business Engine queries read fewer records from large tables joined to a small filtered one, such as ODHEAD, MHDISH or OINVOH joined to the lines of one invoice, and from a table joined to a CTE.\n- Business Engine queries no longer read a whole table when a joined value is blank, and a query with text on a number field, such as `OQCONN = 'REPLACE_WITH_SHIPMENT_NUMBER'`, finishes straight away with no rows.\n- **Reuse tables** now picks up rows added, changed or deleted in M3 since the table was read.\n- Business Engine queries with parameters such as `:FromDate` say straight away which parameters need a value, instead of \"Incorrect number of bindings supplied\".\n- Column names in double quotes, such as `\"From Wh\"`, no longer make Business Engine queries fail with \"No table with that name exists\" or \"A string literal is not closed\".\n- While a Business Engine query counts a table's records in M3, the progress line says so instead of \"Planning\".\n- When M3 is busy and turns calls away, the Business Engine progress line shows how many and how long PUCT has waited before trying them again.\n- Under Business Engine query results, the row count line also shows how many M3 calls the query made and how long they took. Calls M3 turned away are counted there too.\n- Upload and Extract files with a number or a date as a column heading can be mapped.\n- **Get Data** names a mapped Upload column that was renamed or removed, instead of running without it.\n- **Cancel** works when clicked straight after **Get Data**. If you cancel the M3 login during **Get Data**, the remaining calls stop and **Retry Failed** sends them once you are connected.\n- The M3 login box closes when PUCT stops waiting for it.\n- When M3 comes back after a failed connect, programs, CMP and DIVI load without clicking refresh, and clicking refresh or **ION Config File** while PUCT is connecting no longer starts a second connect.\n- A sheet that fails to open no longer stays selected, or opens at the next start.\n- Paging quickly through results no longer leaves an older page on screen, and picking another program quickly no longer shows the previous program's transactions.\n- A failed Excel download no longer deletes the file you chose to replace.\n- In the light theme the title bar is off-white instead of purple, as the dark theme's is black.\n- When PUCT is moved onto a screen of another size, or you change Scale, it moves back onto that screen instead of being left over its edge.\n- On a screen whose Windows display scale differs from your main screen's, PUCT is sharp instead of slightly blurry, and maximizing it there no longer leaves a thin line of PUCT on the screen next to it.\n- When you drag PUCT onto a screen with a different Windows scale, it resizes as it crosses over, like other apps do, instead of jumping to a new size after you let go of the mouse.\n- Columns in the field grid and in query results sit next to each other, so Ign Blank and Ign 0 are no longer far apart. The last column takes the spare width.\n- The counts at the top are bigger and centred in their cards, and the SQL editors use larger text.\n- Text across PUCT uses one readable size, and headings are no longer in capitals. Buttons and boxes in the same row have the same height.\n- File paths use the normal font, so more of a long path fits in its box.\n- The Mapping dropdowns show the whole field name, such as MMITNO, instead of cutting off the last letter.\n- The Issues card shows 0 in green when nothing differs.\n- The cards at the top show just the counts, and the Extract File pane no longer repeats the row count above its data.\n- Empty panes no longer show instructions, and buttons and column headers no longer show hover tips. The refresh button keeps its tip, since it's only an icon.\n- When some API calls fail, the record count under the API data is amber instead of green. Cancelling Get Data or a query is no longer shown as an error.\n- The recycle icon on the refresh button and the sun or moon icon beside it are the same size now, each in the middle of its button.\n- Scrollbars are easier to see in dark mode, and the white squares in the scrollbar corners are gone. Status bar messages are easier to read in light mode.\n- The M3 Login and Activate License windows match the rest of PUCT, and their buttons are easier to read in dark mode.\n- DataLake and Business Engine queries show a moving bar while they run, and the SQL editors leave some space around the query.\n- The Ign Blank and Ign 0 ticks line up under the boxes that tick them all."
+    },
+    {
+      "version": "4.2.5",
+      "notes": "- You can only type or paste a Program or Transaction that's in the list. To pick a different one, clear the current one first."
+    },
+    {
+      "version": "4.2.4",
+      "notes": "- The Refresh M3 button stays clickable when no ION Config File is loaded, so you can still check for PUCT updates. It doesn't spin then, since there is no M3 connection to refresh.\n- **Compare** is turned off while **Load from Config** is applying a config, so a comparison can't start with half-applied settings.\n- PUCT always installs the newest version. Clicking **Update** fetches the latest release before downloading, and clicking **Restart** first checks whether a newer version than the downloaded one is out and downloads that instead. The Refresh M3 button and the hourly check also look for newer versions while an update waits for **Restart**, and the release notes then show everything since your version."
+    },
+    {
+      "version": "4.2.3",
+      "notes": "- Saving the Upload or Extract file in Excel, even while it stays open, now reloads it in PUCT within a couple of seconds: new rows, columns and sheets show up, and your key, exclude, type and mapping choices are kept for the columns still there.\n- The **Update** button, when an update is available, now has the same white background as the panel around it instead of grey."
+    },
+    {
+      "version": "4.2.2",
+      "notes": "- Saved queries in the History tab now use the same SQL colours as the SQL tab."
+    },
+    {
+      "version": "4.2.1",
+      "notes": "- The Format SQL button has an icon.\n- Closing PUCT while an update is downloading now deletes the half-finished download instead of leaving a `.puct-update-*` folder next to PUCT.exe.\n- Hovering the **Update** button shows what's new: the release notes of every version between yours and the update, newest first."
+    },
+    {
+      "version": "4.1.16",
+      "notes": "- The Update button matches DataPulse: a red outline with a pulsing red dot when an update is waiting.\n- While an update downloads or installs, the Update button is greyed out but keeps its icon and size."
+    },
+    {
+      "version": "4.1.14",
+      "notes": "- The Update button no longer shrinks or loses its icon while an update downloads."
+    },
+    {
+      "version": "4.1.12",
+      "notes": "- New **Load from Config** button (before Reset Mapping) applies the chosen Comparison Config: column settings, mappings, SQL and M3 selections. Choosing a config file or starting the app no longer applies it.\n- Re-running a query keeps your column mappings.\n- Fixed M3 selections coming back wrong after Refresh or reconnecting.\n- Column names with leading or trailing spaces keep them when a config is saved and loaded.\n- The config Save button now sits beside the Comparison Config button.\n- **Run Comparison** is now **Compare**, and **Save** is now **Save Report**.\n- Lighter text throughout, the Matched count in green, and stronger button colours in dark mode."
+    }
+  ],
+  "min_version": "4.3.1",
+  "signature": "8oDV2OHWtEHllR2ImWGFLpouAy+n8jW+8Y4bxCY9KNTlAa1YvI9zCenf1aNaKoIo0rXaIXasUgcsPmMtH9KvBQ=="
+}
