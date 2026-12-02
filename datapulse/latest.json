@@ -1,10 +1,14 @@
 {
-  "version": "4.0.5",
-  "url": "https://asia-southeast1-data-validator-tool-63093.cloudfunctions.net/datapulseUpdates/download/v4.0.5",
-  "size": 52509074,
-  "sha256": "f7526f31051d435a7d04b473d778e19dc1de653e5c824a845b6d81ff810ac08e",
-  "notes": "DataPulse v4.0.5",
+  "version": "4.0.6",
+  "url": "https://asia-southeast1-data-validator-tool-63093.cloudfunctions.net/datapulseUpdates/download/v4.0.6",
+  "size": 52509791,
+  "sha256": "69b8050860c324933a1caa62fa3d05f698d81d9f17f3965260ff1166acce2d40",
+  "notes": "DataPulse v4.0.6\n- The refresh button (and **Update**) now finds an update published a moment ago. Before, it could miss one published in the last five minutes.",
   "history": [
+    {
+      "version": "4.0.6",
+      "notes": "- The refresh button (and **Update**) now finds an update published a moment ago. Before, it could miss one published in the last five minutes."
+    },
     {
       "version": "4.0.5",
       "notes": "- No user-facing changes."
@@ -90,6 +94,6 @@
       "notes": "- Purple primary buttons and active tabs in both themes.\n- The footer now displays the installed app version automatically.\n- Signed in-app updates with licensed private downloads."
     }
   ],
-  "min_version": "4.0.4",
-  "signature": "PaGiLInQ4rZLq1Zldm91VI3c4anAsup2N3MZMQ6ZI/Uoke3ZN3QHvOwOmCuikPerIxcw5/Z0c24dXCz2gQyXAw=="
+  "min_version": "4.0.6",
+  "signature": "NOkfAf80rHSnkFX8vOO8kHtZlZG6IaJ0b/9JaYA65vJrmHdDrBL9ECMR43ke2KFoChEb6hKA9QJZaph9SakRDw=="
 }
