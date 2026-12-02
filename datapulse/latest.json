@@ -1,10 +1,14 @@
 {
-  "version": "4.0.4",
-  "url": "https://asia-southeast1-data-validator-tool-63093.cloudfunctions.net/datapulseUpdates/download/v4.0.4",
-  "size": 52510512,
-  "sha256": "fa73f73e7bb5a2aea7664a2998d626ef76169f7df667b3fb82361115a2e3553d",
-  "notes": "DataPulse v4.0.4\n- When an update is required, DataPulse says so next to **Update**, and only **Update** works until you install it. Anything already running finishes first, including **Update M3 DB**, and its **Cancel** or **Stop** button still works.\n- **Restart** also waits for a download, a copy or an **Update M3 DB** that is still running.",
+  "version": "4.0.5",
+  "url": "https://asia-southeast1-data-validator-tool-63093.cloudfunctions.net/datapulseUpdates/download/v4.0.5",
+  "size": 52509074,
+  "sha256": "f7526f31051d435a7d04b473d778e19dc1de653e5c824a845b6d81ff810ac08e",
+  "notes": "DataPulse v4.0.5",
   "history": [
+    {
+      "version": "4.0.5",
+      "notes": "- No user-facing changes."
+    },
     {
       "version": "4.0.4",
       "notes": "- When an update is required, DataPulse says so next to **Update**, and only **Update** works until you install it. Anything already running finishes first, including **Update M3 DB**, and its **Cancel** or **Stop** button still works.\n- **Restart** also waits for a download, a copy or an **Update M3 DB** that is still running."
@@ -87,5 +91,5 @@
     }
   ],
   "min_version": "4.0.4",
-  "signature": "VOHRQ8wBdVA39aTk9Ip+NHeY445uF3znOmp1JUkFOVWDi251JY0NlSUiKQyubUac0WKIsR/8HhudjA6VbewrCg=="
+  "signature": "PaGiLInQ4rZLq1Zldm91VI3c4anAsup2N3MZMQ6ZI/Uoke3ZN3QHvOwOmCuikPerIxcw5/Z0c24dXCz2gQyXAw=="
 }
