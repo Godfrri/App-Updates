@@ -1,10 +1,14 @@
 {
-  "version": "1.1.9",
-  "url": "https://asia-southeast1-data-validator-tool-63093.cloudfunctions.net/doppelUpdates/download/v1.1.9",
-  "size": 18218218,
-  "sha256": "58378bd75b65a1aff051a2d783cf1744599f48a0b72a5e36a97f6cd5cc2a7944",
-  "notes": "Doppel v1.1.9\n- Doppel now looks for updates without the license server, so the check is quicker and still works when the license server is slow. **Reconnect** looks for one too and finds a version published a minute ago.\n- When an update is required, Doppel says so beside **Update** and only **Update** works until it is installed. A comparison, upload or save that is running finishes first.\n- **Restart** waits until a running job has finished, and says so.\n- Doppel's license server has moved. Your license carries over: the first start checks it again with your saved key, without asking.",
+  "version": "1.2.0",
+  "url": "https://asia-southeast1-data-validator-tool-63093.cloudfunctions.net/doppelUpdates/download/v1.2.0",
+  "size": 18220262,
+  "sha256": "0cf9e6233a9022ccd32b827c6b87966502cd015a0869055cb11bfead7cc87011",
+  "notes": "Doppel v1.2.0\n- When an update is required, **Update required** now shows in the status bar at the bottom, after the connection status, instead of beside **Update**.",
   "history": [
+    {
+      "version": "1.1.9",
+      "notes": "- Doppel now looks for updates without the license server, so the check is quicker and still works when the license server is slow. **Reconnect** looks for one too and finds a version published a minute ago.\n- When an update is required, Doppel says so beside **Update** and only **Update** works until it is installed. A comparison, upload or save that is running finishes first.\n- **Restart** waits until a running job has finished, and says so.\n- Doppel's license server has moved. Your license carries over: the first start checks it again with your saved key, without asking."
+    },
     {
       "version": "1.1.8",
       "notes": "- In **Config Compare**'s Issues panel, the area's band and the Field, Base and Target headings now stay at the top while you scroll, instead of the headings stopping partway down with rows showing above them."
@@ -74,6 +78,6 @@
       "notes": "- The **Sales** tab has 15 more programs: delivery terms (CRS065), delivery methods (CRS070), payment terms (CRS075), salespersons (CRS100), line charges and their rates (CRS275, CRS277), order type documents, charges, field defaults and groups (OIS011, OIS013, OIS014, OIS028), order charges (OIS030), cash desks with their payment methods and users (OIS210, OIS211, OIS212) and delivery window parameters (OIS225). Each language of a delivery term, delivery method or payment term is a record of its own. Where M3 has no API to add or change a record, the plan lists it to do by hand, and it warns when ticked records need an order type, charge or cash desk the target doesn't have yet. Sales opens on the program you had open last.\n- **Sales** no longer lists records only the target has. They were never deleted, so the **Extra** rows only got in the way.\n- On **Sales**, the list and the Issues / Plan panel take half the window each, whichever program is open.\n- The **In target** box keeps one width on every tab. Two picks show when they fit, otherwise it says how many are picked.\n- **Sales** now clears a field that's blank in the base but set in the target, where M3's API allows it. Fields it can't clear are listed to clear by hand."
     }
   ],
-  "min_version": "1.1.9",
-  "signature": "UXCEUnZz7oacFSu1vTOOS89dZnmCXWY/TJdh7nVW7TLUHFANDEp0lRzdY2SEGZrTgoeMZz/gVgRiqyCymlEzBA=="
+  "min_version": "1.2.0",
+  "signature": "XwDfeXlm3lFVclYPsTrMpiYV/V0TDYvBPvdiM6+h4DBkp9xktZpuAEA9kF9CGSuOgb++pbeGpfvWOPztGV7EBA=="
 }
