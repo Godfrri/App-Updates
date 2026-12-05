@@ -1,10 +1,14 @@
 {
-  "version": "4.0.7",
-  "url": "https://asia-southeast1-data-validator-tool-63093.cloudfunctions.net/datapulseUpdates/download/v4.0.7",
-  "size": 52510422,
-  "sha256": "a71fbccdd484dced263ece8144251705be381ac5407beeb78dfad702a1bf1887",
-  "notes": "DataPulse v4.0.7\n- The \"Update required\" message now shows in the status bar at the bottom, next to the connection status, so the ION Config File path gets its full width back.",
+  "version": "4.0.8",
+  "url": "https://asia-southeast1-data-validator-tool-63093.cloudfunctions.net/datapulseUpdates/download/v4.0.8",
+  "size": 52588456,
+  "sha256": "0a8e333f8a15235cf8e244c4e381336ded3e8abe70d6cf9a1271b99dc0eb0245",
+  "notes": "DataPulse v4.0.8\n- In the DataLake and Business Engine Query SQL boxes, clicking in the empty space below the SQL now puts the cursor at the end of it.\n- Selecting a word in the SQL now outlines its other copies.\n- The SQL boxes now mark matching brackets, close brackets and quotes as you type, and shade the line you're on.\n- Ctrl+F finds text in the SQL and Ctrl+H finds and replaces it.\n- While you type in the SQL, a list suggests fields from the tables in your query, with their descriptions, plus SQL keywords. Ctrl+Space opens it at any time.\n- When a Business Engine query has a mistake, the error now says what is wrong in plain words and marks the exact word in the SQL, also when you run a selection or the query uses {Column} values from the Upload file.\n- When M3 doesn't recognise a field in a Business Engine query, the error now suggests the field you may have meant.\n- F8 in the Business Engine SQL takes you to the marked mistake.\n- The license and M3 Login popups have a plain title with a small icon instead of the blue bar across the top.\n- If two field names in a Business Engine query have no comma between them, the query still runs and a note says so, with a **Show in SQL** button.",
   "history": [
+    {
+      "version": "4.0.8",
+      "notes": "- In the DataLake and Business Engine Query SQL boxes, clicking in the empty space below the SQL now puts the cursor at the end of it.\n- Selecting a word in the SQL now outlines its other copies.\n- The SQL boxes now mark matching brackets, close brackets and quotes as you type, and shade the line you're on.\n- Ctrl+F finds text in the SQL and Ctrl+H finds and replaces it.\n- While you type in the SQL, a list suggests fields from the tables in your query, with their descriptions, plus SQL keywords. Ctrl+Space opens it at any time.\n- When a Business Engine query has a mistake, the error now says what is wrong in plain words and marks the exact word in the SQL, also when you run a selection or the query uses {Column} values from the Upload file.\n- When M3 doesn't recognise a field in a Business Engine query, the error now suggests the field you may have meant.\n- F8 in the Business Engine SQL takes you to the marked mistake.\n- The license and M3 Login popups have a plain title with a small icon instead of the blue bar across the top.\n- If two field names in a Business Engine query have no comma between them, the query still runs and a note says so, with a **Show in SQL** button."
+    },
     {
       "version": "4.0.7",
       "notes": "- The \"Update required\" message now shows in the status bar at the bottom, next to the connection status, so the ION Config File path gets its full width back."
@@ -99,5 +103,5 @@
     }
   ],
   "min_version": "4.0.6",
-  "signature": "CGQJZieGOsdWAFNTbF8a+hxRhRK1Bn/IWL+mVyi5aEE1NCNIcUJ2+zsJUIO7I6BWXgDVlk/fJot3LRxa79ZPCg=="
+  "signature": "MaiAqDH3xtgswLXbYGfxb9WNEREBDiHnl3xwGC3tov3PUpDxYms1F8kPydK2MWkNOvOVhD45MiSP1sIKLL0mBg=="
 }
