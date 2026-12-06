@@ -1,11 +1,15 @@
 {
-  "version": "12.4.0",
-  "url": "https://europe-west2-data-validator-tool-63093.cloudfunctions.net/dvutUpdates/download/v12.4.0",
-  "size": 39257512,
-  "sha256": "bcacfd001d535e43cb0a5029d2ae73a4a0adb78231502c67b4a91f3092961e9a",
-  "notes": "DVUT v12.4.0\n- After you switch ION Config File, CMP or DIVI, an API or transaction that the new connection doesn't offer is cleared, and the transaction list is reloaded for the new connection. Your earlier pick comes back when you switch back.\n- If the transaction list can't be loaded after one of those switches, the old list is cleared and the log says why.",
+  "version": "12.4.1",
+  "url": "https://europe-west2-data-validator-tool-63093.cloudfunctions.net/dvutUpdates/download/v12.4.1",
+  "size": 39258576,
+  "sha256": "75d33e4a8cdd978c1812b6fe888de186f77272bf3e9f9bbd6bad0fde474e7ce8",
+  "notes": "DVUT v12.4.1\n- A template field with a Lngth of inf is validated like the other fields instead of being skipped, with a note that its length isn't checked.\n- If the license server is busy when DVUT opens, Try again shows after about 45 seconds instead of up to a minute and a half.\n- DVUT only opens on a license answer that really came from the license server. If an answer can't be checked, it says so and offers Try again.",
   "min_version": "12.3.7",
   "history": [
+    {
+      "version": "12.4.1",
+      "notes": "- A template field with a Lngth of inf is validated like the other fields instead of being skipped, with a note that its length isn't checked.\n- If the license server is busy when DVUT opens, Try again shows after about 45 seconds instead of up to a minute and a half.\n- DVUT only opens on a license answer that really came from the license server. If an answer can't be checked, it says so and offers Try again."
+    },
     {
       "version": "12.4.0",
       "notes": "- After you switch ION Config File, CMP or DIVI, an API or transaction that the new connection doesn't offer is cleared, and the transaction list is reloaded for the new connection. Your earlier pick comes back when you switch back.\n- If the transaction list can't be loaded after one of those switches, the old list is cleared and the log says why."
@@ -87,5 +91,5 @@
       "notes": "- While an update downloads, the Update button is greyed out but keeps its red dot.\n- The theme button and the Parallel tick no longer show tooltips.\n- Hovering the **Update** button shows what's new: the release notes of every version between yours and the update, newest first."
     }
   ],
-  "signature": "rdsbTLQYJhelJFeaeqREHn6OxG+B5fdS5szjGvlLl29Z8lwSsTeadVYszvHSMci+0Wp6dNMrPY+fhxuHwEG/DQ=="
+  "signature": "tyiNmLFpvhWN/ti1UhwSBPEaSSGh7J5YY9F+mrvMAzSEcA6eo6wpfV7Km97RTW1nvegj0HVnvX/HHmoMEdFsDQ=="
 }
