@@ -1,10 +1,14 @@
 {
-  "version": "4.0.9",
-  "url": "https://asia-southeast1-data-validator-tool-63093.cloudfunctions.net/datapulseUpdates/download/v4.0.9",
-  "size": 52605495,
-  "sha256": "3d4bd2242b0a9ac6a6485b74a142a78e5213ec5f79bb09b8f9c9fc7fe9b3b23c",
-  "notes": "DataPulse v4.0.9\n- **Update from File** with a CSV Upload file counts a row of empty cells (`,`) for **Skip** the way Get Data does, so both start at the same row.\n- Switching back and forth between programs quickly no longer clears the transaction you picked.\n- Refreshing while GitHub is busy no longer offers an older update in place of a newer one already shown.\n- Filtering the API and DataLake results for a number as the grid shows it, such as 1.5 for 1.50, now finds it.\n- DataLake results keep the spaces at the end of the last value on each page.\n- Excel downloads keep text that mixes in digits from other scripts, such as Arabic-Indic digits, as text instead of turning it into a number.\n- A decimal followed by a line break in a cell keeps the line break in the grid.\n- Release notes no longer list \"No user-facing changes.\" next to real changes after a cancelled release.\n- With **Dynamic Indexing** on, queries on a table you have already read since connecting come back faster.\n- With **Dynamic Indexing** on, tables keyed by division, facility or warehouse (such as CSYCAL) are now read in parallel instead of page by page.\n- With **Dynamic Indexing** on, queries on tables that have no sort options in M3 (such as CSYSTR) no longer start a little later than with it off.",
+  "version": "4.1.0",
+  "url": "https://asia-southeast1-data-validator-tool-63093.cloudfunctions.net/datapulseUpdates/download/v4.1.0",
+  "size": 52609720,
+  "sha256": "24638e8aa57e27e271fe6de5f5115c70aca18aa2750929a4056e601e3af6d8b7",
+  "notes": "DataPulse v4.1.0\n- A **Descriptions in Downloads** tick box beside **Filter** puts the field descriptions under the field names in .csv and .xlsx downloads.\n- An Upload CSV saved from Excel as \"CSV (Comma delimited)\" now loads when it has accented letters, and keeps them.\n- In a DataLake result with one column, rows whose value is only spaces are no longer left out.\n- The API results line now says \"1 call failed\" and \"1 failed call recovered\" instead of \"1 calls\".",
   "history": [
+    {
+      "version": "4.1.0",
+      "notes": "- A **Descriptions in Downloads** tick box beside **Filter** puts the field descriptions under the field names in .csv and .xlsx downloads.\n- An Upload CSV saved from Excel as \"CSV (Comma delimited)\" now loads when it has accented letters, and keeps them.\n- In a DataLake result with one column, rows whose value is only spaces are no longer left out.\n- The API results line now says \"1 call failed\" and \"1 failed call recovered\" instead of \"1 calls\"."
+    },
     {
       "version": "4.0.9",
       "notes": "- **Update from File** with a CSV Upload file counts a row of empty cells (`,`) for **Skip** the way Get Data does, so both start at the same row.\n- Switching back and forth between programs quickly no longer clears the transaction you picked.\n- Refreshing while GitHub is busy no longer offers an older update in place of a newer one already shown.\n- Filtering the API and DataLake results for a number as the grid shows it, such as 1.5 for 1.50, now finds it.\n- DataLake results keep the spaces at the end of the last value on each page.\n- Excel downloads keep text that mixes in digits from other scripts, such as Arabic-Indic digits, as text instead of turning it into a number.\n- A decimal followed by a line break in a cell keeps the line break in the grid.\n- Release notes no longer list \"No user-facing changes.\" next to real changes after a cancelled release.\n- With **Dynamic Indexing** on, queries on a table you have already read since connecting come back faster.\n- With **Dynamic Indexing** on, tables keyed by division, facility or warehouse (such as CSYCAL) are now read in parallel instead of page by page.\n- With **Dynamic Indexing** on, queries on tables that have no sort options in M3 (such as CSYSTR) no longer start a little later than with it off."
@@ -107,5 +111,5 @@
     }
   ],
   "min_version": "4.0.9",
-  "signature": "qm4f3WrC7WjBhFyOIZwJQakrEB7N7MNWS0etC2+Vr5F8HW2edN/eEGwlH6YjNJ/OMirSFTed97WA9lBaF+ntBw=="
+  "signature": "yp4PYEi3pTrhlW5Nzp9WQHcw9/eFxfl2RSxWUw5+cfw/UUtawFI0XA86waqsIOsS6fRiZoG6bZYOGHZzETUrBA=="
 }
