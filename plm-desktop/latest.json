@@ -1,0 +1,15 @@
+{
+  "version": "1.0.3",
+  "url": "https://europe-west2-data-validator-tool-63093.cloudfunctions.net/plmDesktopUpdates/download/v1.0.3",
+  "size": 15713646,
+  "sha256": "98e730f471c3bbcddc90cbd26b279a28bb4796d64cf1488170ffd19361645731",
+  "notes": "PLM Desktop v1.0.3\n- The Env box shows the end of a long environment name, and Schema sits with Template and Sheet.\n- The tool has its own icon, a violet box with a green check, so it is easy to tell apart from the Data Validation and Upload Tool on the taskbar.\n- The output box is the same height as in the Data Validation and Upload Tool, so the window is a little shorter.\n- The ticks and settings above the output box sit in tidy groups on the left, with the connection status at the right end.\n- First desktop version of the PLM Data Validation and Upload Tool, with the same checks and uploads as the H5 tool.\n- The license key is activated once on this PC, as in the Data Validation and Upload Tool, and is checked when the tool starts, before signing in to ION.\n- When a new version is out, an Update button shows what changed, downloads it, and Restart installs it, as in the Data Validation and Upload Tool.",
+  "min_version": "1.0.3",
+  "history": [
+    {
+      "version": "1.0.3",
+      "notes": "- The Env box shows the end of a long environment name, and Schema sits with Template and Sheet.\n- The tool has its own icon, a violet box with a green check, so it is easy to tell apart from the Data Validation and Upload Tool on the taskbar.\n- The output box is the same height as in the Data Validation and Upload Tool, so the window is a little shorter.\n- The ticks and settings above the output box sit in tidy groups on the left, with the connection status at the right end.\n- First desktop version of the PLM Data Validation and Upload Tool, with the same checks and uploads as the H5 tool.\n- The license key is activated once on this PC, as in the Data Validation and Upload Tool, and is checked when the tool starts, before signing in to ION.\n- When a new version is out, an Update button shows what changed, downloads it, and Restart installs it, as in the Data Validation and Upload Tool."
+    }
+  ],
+  "signature": "+KbaVcI3jCEcajCXg55mR4jvzx00zj8wm78Xj9vM056iKjBc9jNsF/UzAd02CyZIay4q5KW85/DPPAP0myQiCA=="
+}
