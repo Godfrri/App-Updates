@@ -1,10 +1,14 @@
 {
-  "version": "4.1.1",
-  "url": "https://asia-southeast1-data-validator-tool-63093.cloudfunctions.net/datapulseUpdates/download/v4.1.1",
-  "size": 36790606,
-  "sha256": "c68caec99b768a8896d97dd3ced386804b10bba0ef0d23046f5f6893a63065dd",
-  "notes": "DataPulse v4.1.1\n- The DataPulse download is smaller, so updates download faster.",
+  "version": "4.1.2",
+  "url": "https://asia-southeast1-data-validator-tool-63093.cloudfunctions.net/datapulseUpdates/download/v4.1.2",
+  "size": 36790219,
+  "sha256": "34e8e258a0f318e51a44c565daddb5a5ada500da8f005b8ca4adf696c63efdc5",
+  "notes": "DataPulse v4.1.2\n- A downloaded update now installs when you close DataPulse, even if you didn't click **Restart**. DataPulse doesn't reopen; the next time you open it, it's the new version.",
   "history": [
+    {
+      "version": "4.1.2",
+      "notes": "- A downloaded update now installs when you close DataPulse, even if you didn't click **Restart**. DataPulse doesn't reopen; the next time you open it, it's the new version."
+    },
     {
       "version": "4.1.1",
       "notes": "- The DataPulse download is smaller, so updates download faster."
@@ -115,5 +119,5 @@
     }
   ],
   "min_version": "4.0.9",
-  "signature": "y9mWxY6c5HgqBhAHal59BThXJWawH4mx7M7RGv2DE9qAuYAbhocsjYPHiaATGQxOgMjN/fD995uIJY8yQBTMDg=="
+  "signature": "svkMnQttT4pXAA6qiOBcpF9s5qmOvgmqJY4+Dd9UaGqMySe01JkhFrBJ41y5Yymwup9dTOASs9d13JyU55KoCg=="
 }
