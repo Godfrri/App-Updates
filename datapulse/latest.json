@@ -1,10 +1,14 @@
 {
-  "version": "4.1.0",
-  "url": "https://asia-southeast1-data-validator-tool-63093.cloudfunctions.net/datapulseUpdates/download/v4.1.0",
-  "size": 52609720,
-  "sha256": "24638e8aa57e27e271fe6de5f5115c70aca18aa2750929a4056e601e3af6d8b7",
-  "notes": "DataPulse v4.1.0\n- A **Descriptions in Downloads** tick box beside **Filter** puts the field descriptions under the field names in .csv and .xlsx downloads.\n- An Upload CSV saved from Excel as \"CSV (Comma delimited)\" now loads when it has accented letters, and keeps them.\n- In a DataLake result with one column, rows whose value is only spaces are no longer left out.\n- The API results line now says \"1 call failed\" and \"1 failed call recovered\" instead of \"1 calls\".",
+  "version": "4.1.1",
+  "url": "https://asia-southeast1-data-validator-tool-63093.cloudfunctions.net/datapulseUpdates/download/v4.1.1",
+  "size": 36790606,
+  "sha256": "c68caec99b768a8896d97dd3ced386804b10bba0ef0d23046f5f6893a63065dd",
+  "notes": "DataPulse v4.1.1\n- The DataPulse download is smaller, so updates download faster.",
   "history": [
+    {
+      "version": "4.1.1",
+      "notes": "- The DataPulse download is smaller, so updates download faster."
+    },
     {
       "version": "4.1.0",
       "notes": "- A **Descriptions in Downloads** tick box beside **Filter** puts the field descriptions under the field names in .csv and .xlsx downloads.\n- An Upload CSV saved from Excel as \"CSV (Comma delimited)\" now loads when it has accented letters, and keeps them.\n- In a DataLake result with one column, rows whose value is only spaces are no longer left out.\n- The API results line now says \"1 call failed\" and \"1 failed call recovered\" instead of \"1 calls\"."
@@ -111,5 +115,5 @@
     }
   ],
   "min_version": "4.0.9",
-  "signature": "yp4PYEi3pTrhlW5Nzp9WQHcw9/eFxfl2RSxWUw5+cfw/UUtawFI0XA86waqsIOsS6fRiZoG6bZYOGHZzETUrBA=="
+  "signature": "y9mWxY6c5HgqBhAHal59BThXJWawH4mx7M7RGv2DE9qAuYAbhocsjYPHiaATGQxOgMjN/fD995uIJY8yQBTMDg=="
 }
