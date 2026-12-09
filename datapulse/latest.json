@@ -1,10 +1,14 @@
 {
-  "version": "4.1.2",
-  "url": "https://asia-southeast1-data-validator-tool-63093.cloudfunctions.net/datapulseUpdates/download/v4.1.2",
-  "size": 36790219,
-  "sha256": "34e8e258a0f318e51a44c565daddb5a5ada500da8f005b8ca4adf696c63efdc5",
-  "notes": "DataPulse v4.1.2\n- A downloaded update now installs when you close DataPulse, even if you didn't click **Restart**. DataPulse doesn't reopen; the next time you open it, it's the new version.",
+  "version": "4.1.3",
+  "url": "https://asia-southeast1-data-validator-tool-63093.cloudfunctions.net/datapulseUpdates/download/v4.1.3",
+  "size": 36795199,
+  "sha256": "d4174936abf2a0cf298131ec28ddc30547e03815b09d8559a8806b46c30e31ac",
+  "notes": "DataPulse v4.1.3\n- **Download Excel** is several times faster for big results with many fields, such as OOHEAD from Business Engine Query. The files are about a third bigger until you save them again in Excel. Business Engine Query .csv downloads are a little faster too.\n- An Excel download with a value such as `<r>x</r>` no longer makes a file Excel can't open.\n- Very big Excel downloads no longer fail at the end with \"Filesize would require ZIP64 extensions\".",
   "history": [
+    {
+      "version": "4.1.3",
+      "notes": "- **Download Excel** is several times faster for big results with many fields, such as OOHEAD from Business Engine Query. The files are about a third bigger until you save them again in Excel. Business Engine Query .csv downloads are a little faster too.\n- An Excel download with a value such as `<r>x</r>` no longer makes a file Excel can't open.\n- Very big Excel downloads no longer fail at the end with \"Filesize would require ZIP64 extensions\"."
+    },
     {
       "version": "4.1.2",
       "notes": "- A downloaded update now installs when you close DataPulse, even if you didn't click **Restart**. DataPulse doesn't reopen; the next time you open it, it's the new version."
@@ -118,6 +122,6 @@
       "notes": "- Purple primary buttons and active tabs in both themes.\n- The footer now displays the installed app version automatically.\n- Signed in-app updates with licensed private downloads."
     }
   ],
-  "min_version": "4.0.9",
-  "signature": "svkMnQttT4pXAA6qiOBcpF9s5qmOvgmqJY4+Dd9UaGqMySe01JkhFrBJ41y5Yymwup9dTOASs9d13JyU55KoCg=="
+  "min_version": "4.1.3",
+  "signature": "J4f1atW91gd5ApmnryB/QK6HATgoyvVzemkLTYXT0asplPpR6ji5nQOmY7tGRp1b4Mzu5MnE+iXX4zcqj+mLBg=="
 }
