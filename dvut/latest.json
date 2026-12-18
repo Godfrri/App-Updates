@@ -1,11 +1,15 @@
 {
-  "version": "12.4.1",
-  "url": "https://europe-west2-data-validator-tool-63093.cloudfunctions.net/dvutUpdates/download/v12.4.1",
-  "size": 39258576,
-  "sha256": "75d33e4a8cdd978c1812b6fe888de186f77272bf3e9f9bbd6bad0fde474e7ce8",
-  "notes": "DVUT v12.4.1\n- A template field with a Lngth of inf is validated like the other fields instead of being skipped, with a note that its length isn't checked.\n- If the license server is busy when DVUT opens, Try again shows after about 45 seconds instead of up to a minute and a half.\n- DVUT only opens on a license answer that really came from the license server. If an answer can't be checked, it says so and offers Try again.",
-  "min_version": "12.3.7",
+  "version": "12.4.2",
+  "url": "https://europe-west2-data-validator-tool-63093.cloudfunctions.net/dvutUpdates/download/v12.4.2",
+  "size": 39270224,
+  "sha256": "057500c5229b3ec2b277d432d8791ac7158c65e12fb4034dc85f99737e82794f",
+  "notes": "DVUT v12.4.2\n- Start Validation without an MRS003 file uses the default rules for the chosen transaction when Default Rules is ticked, so Sub Masters, dependencies, conditions, decimals and duplicates are checked where defaults exist.\n- Start Validation with no upload data file selected now asks you to select one instead of showing an error.\n- A downloaded MRS003 template comes filled in with the default rules for its transaction when Default Rules is ticked, where they exist.\n- A new Default Rules tick in the options bar turns the default rules on or off. It starts ticked.\n- Print Error Log now sits next to Stop on Error, and the window is a little wider to fit the new tick.\n- Sub Master checks on number fields treat 1 and 01 as the same value, so VAT codes and other codes M3 keeps as 01 no longer fail when the file has 1.\n- The decimal places check ignores zeros at the end, as M3 does, so 5.00 passes a field with no decimals.\n- The M3 connection status now sits at the bottom, before the copyright, and the window is narrower.",
+  "min_version": "12.4.2",
   "history": [
+    {
+      "version": "12.4.2",
+      "notes": "- Start Validation without an MRS003 file uses the default rules for the chosen transaction when Default Rules is ticked, so Sub Masters, dependencies, conditions, decimals and duplicates are checked where defaults exist.\n- Start Validation with no upload data file selected now asks you to select one instead of showing an error.\n- A downloaded MRS003 template comes filled in with the default rules for its transaction when Default Rules is ticked, where they exist.\n- A new Default Rules tick in the options bar turns the default rules on or off. It starts ticked.\n- Print Error Log now sits next to Stop on Error, and the window is a little wider to fit the new tick.\n- Sub Master checks on number fields treat 1 and 01 as the same value, so VAT codes and other codes M3 keeps as 01 no longer fail when the file has 1.\n- The decimal places check ignores zeros at the end, as M3 does, so 5.00 passes a field with no decimals.\n- The M3 connection status now sits at the bottom, before the copyright, and the window is narrower."
+    },
     {
       "version": "12.4.1",
       "notes": "- A template field with a Lngth of inf is validated like the other fields instead of being skipped, with a note that its length isn't checked.\n- If the license server is busy when DVUT opens, Try again shows after about 45 seconds instead of up to a minute and a half.\n- DVUT only opens on a license answer that really came from the license server. If an answer can't be checked, it says so and offers Try again."
@@ -91,5 +95,5 @@
       "notes": "- While an update downloads, the Update button is greyed out but keeps its red dot.\n- The theme button and the Parallel tick no longer show tooltips.\n- Hovering the **Update** button shows what's new: the release notes of every version between yours and the update, newest first."
     }
   ],
-  "signature": "tyiNmLFpvhWN/ti1UhwSBPEaSSGh7J5YY9F+mrvMAzSEcA6eo6wpfV7Km97RTW1nvegj0HVnvX/HHmoMEdFsDQ=="
+  "signature": "r2I9GBgzCUG0QkovxFzitZtk1yuPjz6tXuD3yU5rhaYYsGFK1ajE+r6Tsmw7apTYVPISC9Tw/q7KgKEFV2xTDA=="
 }
