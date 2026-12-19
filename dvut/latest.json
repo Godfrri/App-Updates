@@ -1,11 +1,15 @@
 {
-  "version": "12.4.4",
-  "url": "https://europe-west2-data-validator-tool-63093.cloudfunctions.net/dvutUpdates/download/v12.4.4",
-  "size": 35857384,
-  "sha256": "d710df4902d8bcd2b57f5b82744713b2cde9fe0b357b90d17c1891034e259d21",
-  "notes": "DVUT v12.4.4\n- DVUT only signs in with ION files that point to Infor Cloud, and names the address it refused.",
-  "min_version": "12.4.4",
+  "version": "12.4.5",
+  "url": "https://europe-west2-data-validator-tool-63093.cloudfunctions.net/dvutUpdates/download/v12.4.5",
+  "size": 13750840,
+  "sha256": "d74a0f922c5c5f40177e541f6a5c046bb85eb79bccd71ee5d75e9d6e450a0c6e",
+  "notes": "DVUT v12.4.5\n- DVUT starts faster and is about 22 MB smaller to download.",
+  "min_version": "12.4.5",
   "history": [
+    {
+      "version": "12.4.4",
+      "notes": "- DVUT only signs in with ION files that point to Infor Cloud, and names the address it refused."
+    },
     {
       "version": "12.4.3",
       "notes": "- Refresh, Update and Restart find a release published a moment ago instead of waiting a few minutes for it to show.\n- Refresh with no ION file loaded says whether DVUT is up to date, an update is available, or the check failed.\n- Update no longer downloads an older release when it can't check for the latest one. It says the check failed so you can retry.\n- An update download that fails because the license token ran out is tried once more with a new token."
@@ -99,5 +103,5 @@
       "notes": "- While an update downloads, the Update button is greyed out but keeps its red dot.\n- The theme button and the Parallel tick no longer show tooltips.\n- Hovering the **Update** button shows what's new: the release notes of every version between yours and the update, newest first."
     }
   ],
-  "signature": "wjgu+NVipkaSPlUxQWnNSxSMROJw/mUeONrYjPF1W/dJxo2YPe4Ux8TXqZvxAj+hyV08/CcZUAY918Zio2bkAQ=="
+  "signature": "717EOOUwzRVR9SiuhhBEn518LZhl6gfE/Bm5GUXVtypmgEYhf1BlZzn6zjx9e3yOxgaEIWFppGDzNMJsLBkBDg=="
 }
