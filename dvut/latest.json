@@ -1,11 +1,15 @@
 {
-  "version": "12.4.3",
-  "url": "https://europe-west2-data-validator-tool-63093.cloudfunctions.net/dvutUpdates/download/v12.4.3",
-  "size": 34261800,
-  "sha256": "46f674f10aa2aae7d7f8a224f68ba268a5205887c327802f67ea799621815012",
-  "notes": "DVUT v12.4.3\n- Refresh, Update and Restart find a release published a moment ago instead of waiting a few minutes for it to show.\n- Refresh with no ION file loaded says whether DVUT is up to date, an update is available, or the check failed.\n- Update no longer downloads an older release when it can't check for the latest one. It says the check failed so you can retry.\n- An update download that fails because the license token ran out is tried once more with a new token.",
-  "min_version": "12.4.3",
+  "version": "12.4.4",
+  "url": "https://europe-west2-data-validator-tool-63093.cloudfunctions.net/dvutUpdates/download/v12.4.4",
+  "size": 35857384,
+  "sha256": "d710df4902d8bcd2b57f5b82744713b2cde9fe0b357b90d17c1891034e259d21",
+  "notes": "DVUT v12.4.4\n- DVUT only signs in with ION files that point to Infor Cloud, and names the address it refused.",
+  "min_version": "12.4.4",
   "history": [
+    {
+      "version": "12.4.3",
+      "notes": "- Refresh, Update and Restart find a release published a moment ago instead of waiting a few minutes for it to show.\n- Refresh with no ION file loaded says whether DVUT is up to date, an update is available, or the check failed.\n- Update no longer downloads an older release when it can't check for the latest one. It says the check failed so you can retry.\n- An update download that fails because the license token ran out is tried once more with a new token."
+    },
     {
       "version": "12.4.2",
       "notes": "- Start Validation without an MRS003 file uses the default rules for the chosen transaction when Default Rules is ticked, so Sub Masters, dependencies, conditions, decimals and duplicates are checked where defaults exist.\n- Start Validation with no upload data file selected now asks you to select one instead of showing an error.\n- A downloaded MRS003 template comes filled in with the default rules for its transaction when Default Rules is ticked, where they exist.\n- A new Default Rules tick in the options bar turns the default rules on or off. It starts ticked.\n- Print Error Log now sits next to Stop on Error, and the window is a little wider to fit the new tick.\n- Sub Master checks on number fields treat 1 and 01 as the same value, so VAT codes and other codes M3 keeps as 01 no longer fail when the file has 1.\n- The decimal places check ignores zeros at the end, as M3 does, so 5.00 passes a field with no decimals.\n- The M3 connection status now sits at the bottom, before the copyright, and the window is narrower."
@@ -95,5 +99,5 @@
       "notes": "- While an update downloads, the Update button is greyed out but keeps its red dot.\n- The theme button and the Parallel tick no longer show tooltips.\n- Hovering the **Update** button shows what's new: the release notes of every version between yours and the update, newest first."
     }
   ],
-  "signature": "DCjHlOGianjeu3QtjqsUEwjrqx3AA2B8MJFt2vjfssA+Qc2FSX0tXCUc9F8sSgG9VuFvkwbhaMeLoMe6S4BoDw=="
+  "signature": "wjgu+NVipkaSPlUxQWnNSxSMROJw/mUeONrYjPF1W/dJxo2YPe4Ux8TXqZvxAj+hyV08/CcZUAY918Zio2bkAQ=="
 }
