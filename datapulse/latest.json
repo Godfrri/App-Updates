@@ -1,11 +1,15 @@
 {
-  "version": "4.1.5",
-  "url": "https://asia-southeast1-data-validator-tool-63093.cloudfunctions.net/datapulseUpdates/download/v4.1.5",
-  "size": 35637328,
-  "sha256": "b7958c757db8e9898f4004b7d377392426563da30f0ed08c0a423572f94fb262",
-  "notes": "DataPulse v4.1.5\n- An update installed when you close DataPulse is now checked to start. If it can't, your previous version is put back and a message says why.\n- **Update** no longer fails when DataPulse has been open long enough for its license token to run out.\n- DataPulse.exe is now code-signed with the GCAPPS certificate, so security tools flag it less, and it is a little smaller.",
-  "min_version": "4.1.5",
+  "version": "4.1.6",
+  "url": "https://asia-southeast1-data-validator-tool-63093.cloudfunctions.net/datapulseUpdates/download/v4.1.6",
+  "size": 16087872,
+  "sha256": "6923bb24d47bbf10f467a61d0d4ed71e284d6b40e12054e418f0c6ce0327cc75",
+  "notes": "DataPulse v4.1.6\n- DataPulse opens much faster and is much smaller to download.",
+  "min_version": "4.1.6",
   "history": [
+    {
+      "version": "4.1.5",
+      "notes": "- An update installed when you close DataPulse is now checked to start. If it can't, your previous version is put back and a message says why.\n- **Update** no longer fails when DataPulse has been open long enough for its license token to run out.\n- DataPulse.exe is now code-signed with the GCAPPS certificate, so security tools flag it less, and it is a little smaller."
+    },
     {
       "version": "4.1.4",
       "notes": "- Get Data on the API tab shows a big result much sooner once M3 has answered, most of all an EXPORTMI read of more than 10,000 records with many fields. The first filter, download or copy of a very big result takes a moment longer.\n- Business Engine Query shows a big result much sooner once the records are read, most of all with many fields, such as `select *` from OOLINE joined to MITMAS. Queries with GROUP BY, DISTINCT or LIMIT, and queries that take a table from an earlier one with **Reuse Extract**, work as before.\n- With **Reuse Extract** ticked, a Business Engine query run straight after a big result may first show \"Loading ... for SQL\" while that result's tables are made ready. **Cancel** stops the wait.\n- A **.csv** download or a copy of such a big Business Engine result is several times faster, and a second download of it much faster again. A result too big to copy says so at once.\n- **.xlsx** downloads are less than a third of the size they were, and more than twice as fast for a big Business Engine result. Excel opens them as before.\n- DataPulse no longer slows down when you switch to another window. On some laptops Windows ran it at about half speed in the background, so a query, download or copy took about twice as long."
@@ -127,5 +131,5 @@
       "notes": "- Purple primary buttons and active tabs in both themes.\n- The footer now displays the installed app version automatically.\n- Signed in-app updates with licensed private downloads."
     }
   ],
-  "signature": "N4XGWY1FGapBwZleN2q8W0BJvH5bzr9beeBhj4S0MDKzlFQDc+LJFP+pYKcJm2U9WkWR5QSyuSDBV3btOHw5CA=="
+  "signature": "ZfdL8xk+waJwKy4JTnygcHsBDgA3iZbMYahIjhiddM7M1KDLNzKl/fvqG34KvBJVuImmD8p7UVf2VrGs8osqAQ=="
 }
