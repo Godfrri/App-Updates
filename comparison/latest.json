@@ -1,9 +1,10 @@
 {
-  "version": "4.3.2",
-  "url": "https://asia-southeast1-data-validator-tool-63093.cloudfunctions.net/comparisonUpdates/download/v4.3.2",
-  "size": 52320205,
-  "sha256": "0376b6d01f78507436cf562d27b5f7afed6c57ca9082d28eada220078fffea50",
-  "notes": "PUCT v4.3.2",
+  "version": "4.3.3",
+  "url": "https://asia-southeast1-data-validator-tool-63093.cloudfunctions.net/comparisonUpdates/download/v4.3.3",
+  "size": 35275392,
+  "sha256": "d1539eadf9cc9b8a222db6923096b1effdc27cdec7a6a010916f83297fb3cae9",
+  "notes": "PUCT v4.3.3\n- If you close PUCT after an update has downloaded, it's installed as PUCT closes, so the next time you open it you're on the new version.\n- The refresh button next to the ION Config File finds an update as soon as it's published. With no ION Config File loaded, it tells you whether PUCT is up to date.\n- **Update** no longer downloads an older version when it can't reach the update server. It says so, and you can try again.",
+  "min_version": "4.3.3",
   "history": [
     {
       "version": "4.3.2",
@@ -66,6 +67,5 @@
       "notes": "- New **Load from Config** button (before Reset Mapping) applies the chosen Comparison Config: column settings, mappings, SQL and M3 selections. Choosing a config file or starting the app no longer applies it.\n- Re-running a query keeps your column mappings.\n- Fixed M3 selections coming back wrong after Refresh or reconnecting.\n- Column names with leading or trailing spaces keep them when a config is saved and loaded.\n- The config Save button now sits beside the Comparison Config button.\n- **Run Comparison** is now **Compare**, and **Save** is now **Save Report**.\n- Lighter text throughout, the Matched count in green, and stronger button colours in dark mode."
     }
   ],
-  "min_version": "4.3.2",
-  "signature": "3Vyx+dFJG04xf9F/k+NjGWE3E+U6uQJS+pu2WfUIFMnJfzdxCPtRBy4Q+No0JJhDED6CasJUn6xsd8lmJjDOCQ=="
+  "signature": "ZNbmLqnPTUFuHjnGrynRi/ubKMQIdIbHfDdD/MQta+r/9M73NEjd5mknG8cLJsxz1zts4toptEh9YFRIFbg5Bg=="
 }
