@@ -1,11 +1,15 @@
 {
-  "version": "4.3.3",
-  "url": "https://asia-southeast1-data-validator-tool-63093.cloudfunctions.net/comparisonUpdates/download/v4.3.3",
-  "size": 35275392,
-  "sha256": "d1539eadf9cc9b8a222db6923096b1effdc27cdec7a6a010916f83297fb3cae9",
-  "notes": "PUCT v4.3.3\n- If you close PUCT after an update has downloaded, it's installed as PUCT closes, so the next time you open it you're on the new version.\n- The refresh button next to the ION Config File finds an update as soon as it's published. With no ION Config File loaded, it tells you whether PUCT is up to date.\n- **Update** no longer downloads an older version when it can't reach the update server. It says so, and you can try again.",
-  "min_version": "4.3.3",
+  "version": "4.3.4",
+  "url": "https://asia-southeast1-data-validator-tool-63093.cloudfunctions.net/comparisonUpdates/download/v4.3.4",
+  "size": 14751776,
+  "sha256": "a2dbb7b0643ec0ea16b84cb947572f965ac805b8b2e89dc03ef12293fe8fa014",
+  "notes": "PUCT v4.3.4\n- PUCT opens a lot faster, and PUCT.exe is less than half the size it was.\n- If you choose an old .xls file, PUCT asks you to save it in Excel as an Excel Workbook (.xlsx) instead of showing a technical error.",
+  "min_version": "4.3.4",
   "history": [
+    {
+      "version": "4.3.3",
+      "notes": "- If you close PUCT after an update has downloaded, it's installed as PUCT closes, so the next time you open it you're on the new version.\n- The refresh button next to the ION Config File finds an update as soon as it's published. With no ION Config File loaded, it tells you whether PUCT is up to date.\n- **Update** no longer downloads an older version when it can't reach the update server. It says so, and you can try again."
+    },
     {
       "version": "4.3.2",
       "notes": "- No user-facing changes."
@@ -67,5 +71,5 @@
       "notes": "- New **Load from Config** button (before Reset Mapping) applies the chosen Comparison Config: column settings, mappings, SQL and M3 selections. Choosing a config file or starting the app no longer applies it.\n- Re-running a query keeps your column mappings.\n- Fixed M3 selections coming back wrong after Refresh or reconnecting.\n- Column names with leading or trailing spaces keep them when a config is saved and loaded.\n- The config Save button now sits beside the Comparison Config button.\n- **Run Comparison** is now **Compare**, and **Save** is now **Save Report**.\n- Lighter text throughout, the Matched count in green, and stronger button colours in dark mode."
     }
   ],
-  "signature": "ZNbmLqnPTUFuHjnGrynRi/ubKMQIdIbHfDdD/MQta+r/9M73NEjd5mknG8cLJsxz1zts4toptEh9YFRIFbg5Bg=="
+  "signature": "FxzmXQkkmuVXqMfeXQnFUl6V8ZZIFHOa04ETQnJzZnimeWDgC3Fs7cFGyUag/iKUJaVnkzjZBVpngzJde6uEAg=="
 }
