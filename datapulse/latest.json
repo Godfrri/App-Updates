@@ -1,11 +1,15 @@
 {
-  "version": "4.1.6",
-  "url": "https://asia-southeast1-data-validator-tool-63093.cloudfunctions.net/datapulseUpdates/download/v4.1.6",
-  "size": 16087872,
-  "sha256": "6923bb24d47bbf10f467a61d0d4ed71e284d6b40e12054e418f0c6ce0327cc75",
-  "notes": "DataPulse v4.1.6\n- DataPulse opens much faster and is much smaller to download.",
-  "min_version": "4.1.6",
+  "version": "4.1.7",
+  "url": "https://asia-southeast1-data-validator-tool-63093.cloudfunctions.net/datapulseUpdates/download/v4.1.7",
+  "size": 16099048,
+  "sha256": "1b301d907a716ed31941647ca33a73bb5ceab6c6b5c0a0d336adf956f5867c91",
+  "notes": "DataPulse v4.1.7\n- **Restart** after a downloaded update no longer keeps failing with a PowerShell message once the updater has failed to start.\n- An **Update M3 DB** or **Update from File** preview that fails or is cancelled after reading from M3 now clears the Data view. Before, the grid kept showing the last query's rows, while copying or downloading them gave the preview's records.\n- A failed **Refresh**, after the IonAPI file was changed to another tenant, now leaves DataPulse disconnected instead of sending the old tenant's sign-in to the new one.\n- Choosing an Upload file that can't be read keeps the file and sheet already loaded.\n- On the API tab, a Transaction whose output fields can't be read now says so, instead of leaving **Get Data** unavailable with no message.\n- After **Retry** on the API tab, an EXPORTMI result shows the field descriptions of the table it read, not those of an earlier result.\n- An API flat-file result with a column such as A_1 beside repeated A columns no longer gets two columns with the same name.\n- Business Engine Query: MEDIAN skips text such as NAN or INF like any other text instead of failing, and LPAD and RPAD with a negative length give an empty value.\n- A Business Engine read that gets a record with too few fields now reports it instead of stopping with \"list index out of range\".\n- Data Lake results from objects with names longer than 16 characters now show their column descriptions.\n- **Update M3 DB** and **Update from File** now show their own \"Checking...\" message first, even right after a query that failed or was cancelled.\n- Business Engine Query: `H.*` now returns every field of its table when a subquery or UNION gives the name H to another table too.\n- Business Engine Query no longer refuses NATURAL LEFT OUTER, RIGHT or FULL joins, or a JOIN whose table name is in quotes, [brackets] or backticks.\n- Business Engine Query: a filter value with ORDER BY in capitals no longer makes the query fail.\n- **Update from File** now saves numbers of 16 or 17 digits exactly as written. They were rounded to 15 digits.\n- **Update M3 DB** now stops with a message if Update Database doesn't open after you sign in, instead of waiting until you press **Stop**.\n- Changing **CMP** or **DIVI** closes an open Update M3 DB preview, and the Data view no longer brings back the other company's Business Engine rows.\n- After a Business Engine query fails or is cancelled, the Data view no longer says it is running.\n- The filter condition menu on a result column now opens under its button at every **Scale**.\n- Clicking **Next** or **Prev** again while a page of results is still loading now moves another page, instead of loading the same page twice.",
+  "min_version": "4.1.7",
   "history": [
+    {
+      "version": "4.1.6",
+      "notes": "- DataPulse opens much faster and is much smaller to download."
+    },
     {
       "version": "4.1.5",
       "notes": "- An update installed when you close DataPulse is now checked to start. If it can't, your previous version is put back and a message says why.\n- **Update** no longer fails when DataPulse has been open long enough for its license token to run out.\n- DataPulse.exe is now code-signed with the GCAPPS certificate, so security tools flag it less, and it is a little smaller."
@@ -131,5 +135,5 @@
       "notes": "- Purple primary buttons and active tabs in both themes.\n- The footer now displays the installed app version automatically.\n- Signed in-app updates with licensed private downloads."
     }
   ],
-  "signature": "ZfdL8xk+waJwKy4JTnygcHsBDgA3iZbMYahIjhiddM7M1KDLNzKl/fvqG34KvBJVuImmD8p7UVf2VrGs8osqAQ=="
+  "signature": "PifnY6+t0klfTFi58iG+z5SkRLoXKuZ9IEgDtDQEGUIJpl8J0rR7vm91IHwEBZySRPg5lakfhoEVGJZFX7p7BA=="
 }
