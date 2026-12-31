@@ -1,11 +1,15 @@
 {
-  "version": "12.5.5",
-  "url": "https://europe-west2-data-validator-tool-63093.cloudfunctions.net/dvutUpdates/download/v12.5.5",
-  "size": 16956296,
-  "sha256": "50536433245591fa796d82a718f56c1416238c973fe2d5e1f73bfde1912d3f4f",
-  "notes": "DVUT v12.5.5\n- With Default Rules on, a new value is no longer reported as Invalid sub master when the file leaves out a column that its must-not-exist check needs, such as the warehouse of an item. The value is then not checked against M3.\n- An MRS003 template downloaded with Default Rules on no longer says that such a value must exist. Download templates you saved earlier again.\n- A small picture with the DVUT icon and \"Starting...\" shows while DVUT opens.\n- The empty window no longer flashes white while DVUT opens in the dark theme.",
-  "min_version": "12.5.5",
+  "version": "12.5.6",
+  "url": "https://europe-west2-data-validator-tool-63093.cloudfunctions.net/dvutUpdates/download/v12.5.6",
+  "size": 16472296,
+  "sha256": "46ebf5626b20bb6c761d63b4e268e4fa9653616e454caf53b8e0eed3419d6a34",
+  "notes": "DVUT v12.5.6\n- While DVUT opens, its window shows the DVUT icon and name in the middle until the page is ready, in the colours of your theme.\n- The small picture that shows before the window opens has round corners.\n- That small picture has an x in the corner. Click it if you opened DVUT by accident, and DVUT does not open.\n- Saving results or Sub Masters no longer fails with \"can't be replaced\" when a virus scanner is still checking the file. DVUT tries again for two seconds first.",
+  "min_version": "12.5.6",
   "history": [
+    {
+      "version": "12.5.5",
+      "notes": "- With Default Rules on, a new value is no longer reported as Invalid sub master when the file leaves out a column that its must-not-exist check needs, such as the warehouse of an item. The value is then not checked against M3.\n- An MRS003 template downloaded with Default Rules on no longer says that such a value must exist. Download templates you saved earlier again.\n- A small picture with the DVUT icon and \"Starting...\" shows while DVUT opens.\n- The empty window no longer flashes white while DVUT opens in the dark theme."
+    },
     {
       "version": "12.5.4",
       "notes": "- When MRS003 lists a field more than once, the rows before the last one no longer count at all. They could still make the field mandatory, check it twice or stop the validation.\n- A stopped Retry Failed counts only the records it sent.\n- A Condition on a number or date reports digits other than 0-9 as an invalid value.\n- After the ION file is removed, Validation Results no longer reads whole Sub Masters from the M3 it was connected to.\n- A long table without sort option 00 also loads when M3 can't count its records by one of the columns.\n- An EXPORTMI Sub API Call with CONO, DIVI or MAXRECS in capitals uses them. The CMP and DIVI boxes were used before.\n- When two columns have the same heading with a space after it, the second one is not sent to M3 either.\n- Start Validation without an MRS003 file and picking a Program sign in to M3 again when the login ran out while the ION file was missing.\n- When DVUT can't close itself to install an update, the Restart button stays off. Close DVUT to finish the update."
@@ -139,5 +143,5 @@
       "notes": "- While an update downloads, the Update button is greyed out but keeps its red dot.\n- The theme button and the Parallel tick no longer show tooltips.\n- Hovering the **Update** button shows what's new: the release notes of every version between yours and the update, newest first."
     }
   ],
-  "signature": "UPQowsffHeOSsTOqsXQ32W/xXaw60cIlkqYLlBMVnh9vXXKRUmqvCDkz/nsXswk/5ZK/lhnK01267croxX6JCw=="
+  "signature": "N+Dp4DFWSX14tjTY1XVLf4y1Nxr6tEjX+Xf3WjrAgwi7FCHNVAThpZS+iKd2TUF9A2rx6FuPPYS3giS3NP1JBQ=="
 }
